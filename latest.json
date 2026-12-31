@@ -1,15 +1,27 @@
 {
- "version": "0.2.0",
- "notes": "The first vloop for Mac.",
+ "version": "0.3.0",
+ "notes": "For Intel Macs and Windows too, and connecting a phone is one button.",
  "files": {
+  "x86_64": {
+   "url": "https://vloop.si/desktop/files/v0.3.0/vloop-0.3.0-mac.zip",
+   "size": 41747740,
+   "sha256": "c0e4c7945d3e32baabddc9feef718fc0b8a5c4fd07593de9f6a860469a27ecbe",
+   "signature": "CN+cb9jTJpHbCABj/GqmtbMxBXrCYStGGDBXSkKd0a3h7KgO6YRIaHo4TtXqQeja0a808P0dFbFA8XGjly7kBQ=="
+  },
   "aarch64": {
-   "url": "https://github.com/Beyon-Digital/vloop-downloads/releases/download/v0.2.0/vloop-0.2.0-aarch64.zip",
-   "sha256": "8d7ce056a177798aa7a735188d433b8be551b5b68a3a64da1d6e85c248c67199",
-   "signature": "NSUCZlZ3ap305cEU0eYhEiz1Dus+ysekro2TCUTq0wi9AHytUGRzmC+W8KD6+Njei0khEJ7sk08m/VgcW1PtCg==",
-   "size": 25209282
+   "url": "https://vloop.si/desktop/files/v0.3.0/vloop-0.3.0-mac.zip",
+   "size": 41747740,
+   "sha256": "c0e4c7945d3e32baabddc9feef718fc0b8a5c4fd07593de9f6a860469a27ecbe",
+   "signature": "iyRREOkYK80VtFIb8I1I+/MSY37I3+U2Advbu8Y6LcZqQk7zIuOIT2O9cfnMivF0Ka1p8e1CgivFICURh+g/BQ=="
+  },
+  "windows-x86_64": {
+   "url": "https://vloop.si/desktop/files/v0.3.0/vloop-setup.exe",
+   "size": 6169155,
+   "sha256": "89f85bbc839aca5a4768b030a3371219cbbd7c3c6a12a3c10d3f8df2de6fc16a",
+   "signature": "Bg+hCeBdAk2iuERfvzzDXPTTY1A62uCY7EOT+9NZHPYk6rfRgIkgDT2UidWPvp3tkNVkzf38eS56qsE2/+o3CQ=="
   }
  },
  "dmg": {
-  "size": 25300512
+  "size": 41642132
  }
 }
