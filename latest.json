@@ -1,0 +1,15 @@
+{
+ "version": "0.2.0",
+ "notes": "The first vloop for Mac.",
+ "files": {
+  "aarch64": {
+   "url": "https://github.com/Beyon-Digital/vloop-downloads/releases/download/v0.2.0/vloop-0.2.0-aarch64.zip",
+   "sha256": "8d7ce056a177798aa7a735188d433b8be551b5b68a3a64da1d6e85c248c67199",
+   "signature": "NSUCZlZ3ap305cEU0eYhEiz1Dus+ysekro2TCUTq0wi9AHytUGRzmC+W8KD6+Njei0khEJ7sk08m/VgcW1PtCg==",
+   "size": 25209282
+  }
+ },
+ "dmg": {
+  "size": 25300512
+ }
+}
