@@ -1,27 +1,27 @@
 {
- "version": "0.3.0",
- "notes": "For Intel Macs and Windows too, and connecting a phone is one button.",
+ "version": "0.4.0",
+ "notes": "Windows now does everything the Mac does: commands, vloop's own browser, apps and the screen from your phone, keeping apps on the computer. Pages of kept apps are shut off more tightly.",
  "files": {
   "x86_64": {
-   "url": "https://vloop.si/desktop/files/v0.3.0/vloop-0.3.0-mac.zip",
-   "size": 41747740,
-   "sha256": "c0e4c7945d3e32baabddc9feef718fc0b8a5c4fd07593de9f6a860469a27ecbe",
-   "signature": "CN+cb9jTJpHbCABj/GqmtbMxBXrCYStGGDBXSkKd0a3h7KgO6YRIaHo4TtXqQeja0a808P0dFbFA8XGjly7kBQ=="
+   "url": "https://vloop.si/desktop/files/v0.4.0/vloop-0.4.0-mac.zip",
+   "size": 41737859,
+   "sha256": "9d336aa7cab300dce3a6e335dc8ffb09419412e455d5ee26c255cb7675a3e66b",
+   "signature": "snrWmPYkRVqCPovtv+21hTbtqs8Dzcsb1sHZpoyajKvI6nZCgXacIYSp0hECB8jsvNUzoNYwPbFMFbOJtg82AQ=="
   },
   "aarch64": {
-   "url": "https://vloop.si/desktop/files/v0.3.0/vloop-0.3.0-mac.zip",
-   "size": 41747740,
-   "sha256": "c0e4c7945d3e32baabddc9feef718fc0b8a5c4fd07593de9f6a860469a27ecbe",
-   "signature": "iyRREOkYK80VtFIb8I1I+/MSY37I3+U2Advbu8Y6LcZqQk7zIuOIT2O9cfnMivF0Ka1p8e1CgivFICURh+g/BQ=="
+   "url": "https://vloop.si/desktop/files/v0.4.0/vloop-0.4.0-mac.zip",
+   "size": 41737859,
+   "sha256": "9d336aa7cab300dce3a6e335dc8ffb09419412e455d5ee26c255cb7675a3e66b",
+   "signature": "jyQThH7fUhtjuCONyyFruGPe+unbWZfVxwkdgcnkLIfZSsLGPKfLx/74nf1osOwDQLCQz4AJgdBunmq69KRKAQ=="
   },
   "windows-x86_64": {
-   "url": "https://vloop.si/desktop/files/v0.3.0/vloop-setup.exe",
-   "size": 6169155,
-   "sha256": "89f85bbc839aca5a4768b030a3371219cbbd7c3c6a12a3c10d3f8df2de6fc16a",
-   "signature": "Bg+hCeBdAk2iuERfvzzDXPTTY1A62uCY7EOT+9NZHPYk6rfRgIkgDT2UidWPvp3tkNVkzf38eS56qsE2/+o3CQ=="
+   "url": "https://vloop.si/desktop/files/v0.4.0/vloop-setup.exe",
+   "size": 16406235,
+   "sha256": "cc5f537cf8c48e55d4d3b62a8a12f5b924692803f2c97524358be66899561294",
+   "signature": "Sw0UUxdJsYcKbOzkEiDuDyKoXVH/XlLArq7jRf2HSd68QP7IGDKsccimiTNfhAiKQBejI4WPDTZ+2aQ/1koUCw=="
   }
  },
  "dmg": {
-  "size": 41642132
+  "size": 41626151
  }
 }
