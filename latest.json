@@ -1,27 +1,27 @@
 {
- "version": "0.4.2",
- "notes": "vloop works in an app beside you, with a pointer of its own: your mouse, keys and windows stay yours. It waits for Stage Manager, leaves the window for choosing files alone, and shows what it does in a calmer, clearer way.",
+ "version": "0.4.3",
+ "notes": "Talk with vloop instead of typing: press the sound waves, speak, and it answers aloud. And say yes once: This Mac, Work without asking, lets it use what you choose without a question each time.",
  "files": {
   "x86_64": {
-   "url": "https://vloop.si/desktop/files/v0.4.2/vloop-0.4.2-mac.zip",
-   "size": 41928019,
-   "sha256": "49e9585586fd0916572e604990b3b7b725c6bb1f8bfc81ec54c16fa99963cf15",
-   "signature": "glK/s8E48egOK11IaaKywaE8FgwnXWQElxlIMdrhf8f0Op4v+EYD43/w43nzCewp8BuLu5Vcej+P8vjtOOB6Bg=="
+   "url": "https://vloop.si/desktop/files/v0.4.3/vloop-0.4.3-mac.zip",
+   "size": 41947559,
+   "sha256": "0ab57ea52a82124bc881bd33329e19466cab1f4745fd945d039814fc871a1794",
+   "signature": "6jtEYoF2fJEVMUolZ6+2fTnE2TGzuUdQo9NYLtliR0z3HnlppQE3vhsKxxxggKFFPsA6cZ5x6igxC5Od6cuXDQ=="
   },
   "aarch64": {
-   "url": "https://vloop.si/desktop/files/v0.4.2/vloop-0.4.2-mac.zip",
-   "size": 41928019,
-   "sha256": "49e9585586fd0916572e604990b3b7b725c6bb1f8bfc81ec54c16fa99963cf15",
-   "signature": "dzcBXmYgS5rPGPF9jRbxYFBb3ukvP3fiNblVJiM8K728wEXXN3UErQ0QWgS6cxZ/71jXlRQt57NN52zoM+b4Bg=="
+   "url": "https://vloop.si/desktop/files/v0.4.3/vloop-0.4.3-mac.zip",
+   "size": 41947559,
+   "sha256": "0ab57ea52a82124bc881bd33329e19466cab1f4745fd945d039814fc871a1794",
+   "signature": "9vYDhmrAeh4yUmHNI1br6vbk6BMaWoN+snFpKBemqUepKqcmyl2qUHHODcVJ4UVkJ8RnLR/xhv/H9QJiszcqAw=="
   },
   "windows-x86_64": {
-   "url": "https://vloop.si/desktop/files/v0.4.2/vloop-setup.exe",
-   "size": 16420936,
-   "sha256": "1c34cda92e5d7519e8d7af6c9657338e20e99671daeb4000b3d93c7794f538fe",
-   "signature": "vhd8UeWVatDCaVB0yhhGRlaon4R7S2ukdvxLsngueVKDjk6jdF9P7t8j4ShydBxMIOkZNLxFWFN4uN0ZLMTrDA=="
+   "url": "https://vloop.si/desktop/files/v0.4.3/vloop-setup.exe",
+   "size": 16430422,
+   "sha256": "a755f94b5ab300b6bb42d5632fc45ca55fb8c7809b240b0342bb20c8e73a109b",
+   "signature": "RPzQt2earM08YEn7vPdiFwqSead04OrUfR78bzhENS9uskBk5LDSkwUBuKQETeArxEu4Na8BKzCz1xdGOQg/BQ=="
   }
  },
  "dmg": {
-  "size": 41778858
+  "size": 41810826
  }
 }
