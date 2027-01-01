@@ -1,27 +1,27 @@
 {
- "version": "0.4.5",
- "notes": "Talk with vloop as on a phone: interrupt it, choose its voice while you talk, and keep talking while you do something else. Prices follow the country you pay from.",
+ "version": "0.4.6",
+ "notes": "From your phone: other desktops, all windows, and a trackpad. Notifications say what they are about, and the sign of who is using your Mac is small and out of the way.",
  "files": {
   "x86_64": {
-   "url": "https://vloop.si/desktop/files/v0.4.5/vloop-0.4.5-mac.zip",
-   "size": 41968436,
-   "sha256": "620b895f836a99183dab02572b96db9e6d394c6b99ff9e86d8b3357b5691db15",
-   "signature": "nK6P7Z5W6R63VFmWl3vxzw/hIy3KnEs0T9Zb/0cZqm3gGsFsJLP2YN73cvgVFW0553Z0sNBql+pLtCigZn3ODg=="
+   "url": "https://vloop.si/desktop/files/v0.4.6/vloop-0.4.6-mac.zip",
+   "size": 42002553,
+   "sha256": "eb2412fe4af8c6c8a73b8b322a8d5f8046d18ec903203857fb669175fc69d8f0",
+   "signature": "Q7vTe8JL1DBA1WA0FXUn1Vsv2n66OHcgKSxFsqTDzZb9gRcA5dj59ja20U/nQX9nlymg3ayRHLMjmAOSWd91Ag=="
   },
   "aarch64": {
-   "url": "https://vloop.si/desktop/files/v0.4.5/vloop-0.4.5-mac.zip",
-   "size": 41968436,
-   "sha256": "620b895f836a99183dab02572b96db9e6d394c6b99ff9e86d8b3357b5691db15",
-   "signature": "ZCRetl1kSBkL2cLMP6GcNMUhem0PQ879P/phntinhT6if28WzD9pkwT+pJ71B5MVCpoQfPi9hmWSu2ldCom+CQ=="
+   "url": "https://vloop.si/desktop/files/v0.4.6/vloop-0.4.6-mac.zip",
+   "size": 42002553,
+   "sha256": "eb2412fe4af8c6c8a73b8b322a8d5f8046d18ec903203857fb669175fc69d8f0",
+   "signature": "CBt54m9fwoqzvvi2xxza09K6EhvOS11HsT1DpTRC2EpM0QD+jVKZmJQy8hRK5MYPySoAEaZAwq6/nuOOn5t2CQ=="
   },
   "windows-x86_64": {
-   "url": "https://vloop.si/desktop/files/v0.4.5/vloop-setup.exe",
-   "size": 16442659,
-   "sha256": "f30b84260c94f262cfdb48f22580f787495897d0f78553481ee0bf439fd392e5",
-   "signature": "9BgGFKk1ibHuMzJFmrIY/4GAghW8ZWBKMZoOtzE9+qwatTryhhBhoZRKVNX4EJyu8B45Veap74ByJndRh2LIAw=="
+   "url": "https://vloop.si/desktop/files/v0.4.6/vloop-setup.exe",
+   "size": 16439986,
+   "sha256": "febd3e0fad67a9e80abe0b70049078d7ef1e92ef2846f7c0571d8234f1062324",
+   "signature": "1TsU4pJ+jE8D6yFhtpbryoyDP/8gAA6o8gbTHNotYNSkcH8DeNetbYQE2bTrKSjaI3yzWWn7acmLfDW65IRHAw=="
   }
  },
  "dmg": {
-  "size": 41828162
+  "size": 41868875
  }
 }
