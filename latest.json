@@ -1,27 +1,27 @@
 {
- "version": "0.4.8",
- "notes": "vloop uses apps without ever taking your pointer, several at once, and knows buttons and fields by name. Its browser asks before pressing a button that says one thing to you and another to programs.",
+ "version": "0.4.9",
+ "notes": "vloop can work in your own browser, Chrome or Safari, in tabs of its own that you can watch and stop. It is off until you switch it on under This Mac.",
  "files": {
   "x86_64": {
-   "url": "https://vloop.si/desktop/files/v0.4.8/vloop-0.4.8-mac.zip",
-   "size": 42168308,
-   "sha256": "01829d2b83c118dc1d36aebfce84919e7cfa79676c199f79aafc78a482170d68",
-   "signature": "ocgWbWttFVmMbcox9ls18BAJf9eUPvPRV9XNq46dMAZiySn10r91wc50o5SFE4eh55bVqs+xSNN670+O4g5MCg=="
+   "url": "https://vloop.si/desktop/files/v0.4.9/vloop-0.4.9-mac.zip",
+   "size": 42627397,
+   "sha256": "7b189c6c0bd75142c7e5d1527a24ba4a96054542785131e1073838b3b84822df",
+   "signature": "Wk22y8qQ47eq4SdWtVBkImCVWq3ZFCRpuJbhr306zAHFSApGYf4VX6Q/Xb1Afrq1HWLKrVNIc1uMj1lSf/0jAQ=="
   },
   "aarch64": {
-   "url": "https://vloop.si/desktop/files/v0.4.8/vloop-0.4.8-mac.zip",
-   "size": 42168308,
-   "sha256": "01829d2b83c118dc1d36aebfce84919e7cfa79676c199f79aafc78a482170d68",
-   "signature": "yZHun28A4d37JiCsxdiYr/JnSfJJiuwxeniRSujL1caebucU3mJT6/OhWinwXcl7R0VGsROu2IKp3mFeefnzDg=="
+   "url": "https://vloop.si/desktop/files/v0.4.9/vloop-0.4.9-mac.zip",
+   "size": 42627397,
+   "sha256": "7b189c6c0bd75142c7e5d1527a24ba4a96054542785131e1073838b3b84822df",
+   "signature": "XzvqVqHjC1sDM+0uOiOgs2liZllWZKr5fld0UP0OpsDR9tzH/WiKrT4GrwcJ17/HglRVN8EZstF3XLcy6q++Cg=="
   },
   "windows-x86_64": {
-   "url": "https://vloop.si/desktop/files/v0.4.8/vloop-setup.exe",
-   "size": 16455874,
-   "sha256": "2a49baa7c6cf9740cfbd724314485acfdeb9f5529e9968e05e969b6321b8896b",
-   "signature": "KDENXetFjcpvaECMfwlWT5TD2XY+ezX/+W/OpK7/R+XycoSexwHJpv/gXieOymfkzYO1QnGAq5S/nAsge/cIAg=="
+   "url": "https://vloop.si/desktop/files/v0.4.9/vloop-setup.exe",
+   "size": 16602620,
+   "sha256": "5a3e9f5a8e437e6a2e12c26c5138b8425787615cfa33dac2bb5956156f2da546",
+   "signature": "ZhvBBp0ZKRcm8NEnH0cijx1Qdl0IRJkYqmqDpqm8BVxOhrYIikDn7hZx/MaCg/uIMHmPB5JaDMhQ3lsVPVfJBg=="
   }
  },
  "dmg": {
-  "size": 41992827
+  "size": 42408885
  }
 }
