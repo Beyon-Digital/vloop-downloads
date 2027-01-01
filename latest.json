@@ -1,27 +1,27 @@
 {
- "version": "0.4.4",
- "notes": "Talking works on the iPhone, and looks new: one orb of light that follows the voice, with large words and no card.",
+ "version": "0.4.5",
+ "notes": "Talk with vloop as on a phone: interrupt it, choose its voice while you talk, and keep talking while you do something else. Prices follow the country you pay from.",
  "files": {
   "x86_64": {
-   "url": "https://vloop.si/desktop/files/v0.4.4/vloop-0.4.4-mac.zip",
-   "size": 41956439,
-   "sha256": "e01d3d7b154f3fc0784451408b0b2740290f9e97a6800d9d0c520d2e0c938b81",
-   "signature": "io8Hen9gshDnwZ1VRkpjcpk3QV3wWJDOcJsmvp8XoGXKMYXQ5D1tvY4Z6sZVsEnYBqVFbqhVMp6dj1LSj+/TCw=="
+   "url": "https://vloop.si/desktop/files/v0.4.5/vloop-0.4.5-mac.zip",
+   "size": 41968436,
+   "sha256": "620b895f836a99183dab02572b96db9e6d394c6b99ff9e86d8b3357b5691db15",
+   "signature": "nK6P7Z5W6R63VFmWl3vxzw/hIy3KnEs0T9Zb/0cZqm3gGsFsJLP2YN73cvgVFW0553Z0sNBql+pLtCigZn3ODg=="
   },
   "aarch64": {
-   "url": "https://vloop.si/desktop/files/v0.4.4/vloop-0.4.4-mac.zip",
-   "size": 41956439,
-   "sha256": "e01d3d7b154f3fc0784451408b0b2740290f9e97a6800d9d0c520d2e0c938b81",
-   "signature": "OxetOgQci6R3Acd6shzGefbOiAMEqt8rDMg7yIBR4vOop4ospFO2KOXLGxj96O+Ly4aRqaUCxkpW6RvTHr/VBw=="
+   "url": "https://vloop.si/desktop/files/v0.4.5/vloop-0.4.5-mac.zip",
+   "size": 41968436,
+   "sha256": "620b895f836a99183dab02572b96db9e6d394c6b99ff9e86d8b3357b5691db15",
+   "signature": "ZCRetl1kSBkL2cLMP6GcNMUhem0PQ879P/phntinhT6if28WzD9pkwT+pJ71B5MVCpoQfPi9hmWSu2ldCom+CQ=="
   },
   "windows-x86_64": {
-   "url": "https://vloop.si/desktop/files/v0.4.4/vloop-setup.exe",
-   "size": 16440182,
-   "sha256": "c0bbef1cfa83783f45b5b697d7b8590a57263b9d3b6c517004714c8a5300cbd8",
-   "signature": "Bthxpau5/qjTqNc8SZel8kw/ZggXHzkdLTfuHWNaYbRqEm2wpQJzufBgU7sEUXFb1B/EFql8S6+qJFtYjAi/DQ=="
+   "url": "https://vloop.si/desktop/files/v0.4.5/vloop-setup.exe",
+   "size": 16442659,
+   "sha256": "f30b84260c94f262cfdb48f22580f787495897d0f78553481ee0bf439fd392e5",
+   "signature": "9BgGFKk1ibHuMzJFmrIY/4GAghW8ZWBKMZoOtzE9+qwatTryhhBhoZRKVNX4EJyu8B45Veap74ByJndRh2LIAw=="
   }
  },
  "dmg": {
-  "size": 41794367
+  "size": 41828162
  }
 }
