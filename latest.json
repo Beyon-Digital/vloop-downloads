@@ -1,27 +1,27 @@
 {
- "version": "0.4.1",
- "notes": "vloop opens the app it should use, runs commands before you share a folder, and shows what macOS still blocks.",
+ "version": "0.4.2",
+ "notes": "vloop works in an app beside you, with a pointer of its own: your mouse, keys and windows stay yours. It waits for Stage Manager, leaves the window for choosing files alone, and shows what it does in a calmer, clearer way.",
  "files": {
   "x86_64": {
-   "url": "https://vloop.si/desktop/files/v0.4.1/vloop-0.4.1-mac.zip",
-   "size": 41776321,
-   "sha256": "5320f77d00bb654e126ef1fbfc80c7681637a30d15eea3de95389978d747b194",
-   "signature": "hJlEFU3GrSmenMX32A76z7RYD6XkBiXacTqYuJz2eUIzXEaVNXaGeW7odEYtja5Ad2uj2stSwOBnoSOuGygRCw=="
+   "url": "https://vloop.si/desktop/files/v0.4.2/vloop-0.4.2-mac.zip",
+   "size": 41928019,
+   "sha256": "49e9585586fd0916572e604990b3b7b725c6bb1f8bfc81ec54c16fa99963cf15",
+   "signature": "glK/s8E48egOK11IaaKywaE8FgwnXWQElxlIMdrhf8f0Op4v+EYD43/w43nzCewp8BuLu5Vcej+P8vjtOOB6Bg=="
   },
   "aarch64": {
-   "url": "https://vloop.si/desktop/files/v0.4.1/vloop-0.4.1-mac.zip",
-   "size": 41776321,
-   "sha256": "5320f77d00bb654e126ef1fbfc80c7681637a30d15eea3de95389978d747b194",
-   "signature": "mldhANps1RVqMk1Suq2wHtvCWU9scdXjIS+B9xTUUEh9S+952gS1/UBY9Hs6u/5vWMwTEGyq2QOFaJ5ZRsTcBA=="
+   "url": "https://vloop.si/desktop/files/v0.4.2/vloop-0.4.2-mac.zip",
+   "size": 41928019,
+   "sha256": "49e9585586fd0916572e604990b3b7b725c6bb1f8bfc81ec54c16fa99963cf15",
+   "signature": "dzcBXmYgS5rPGPF9jRbxYFBb3ukvP3fiNblVJiM8K728wEXXN3UErQ0QWgS6cxZ/71jXlRQt57NN52zoM+b4Bg=="
   },
   "windows-x86_64": {
-   "url": "https://vloop.si/desktop/files/v0.4.1/vloop-setup.exe",
-   "size": 16417492,
-   "sha256": "b3fed5fbc1929c35dd4038c9898a092247901aa2a946fc5d0ffd87a678ef46c4",
-   "signature": "ie4iX5LFGkbXGzpANxUkgwkmDF2eOubAykmf8ycW1EZFduO2Xiwb0A+wqq3tasr+IhfcrE3xqhRxB0FLiG8pAA=="
+   "url": "https://vloop.si/desktop/files/v0.4.2/vloop-setup.exe",
+   "size": 16420936,
+   "sha256": "1c34cda92e5d7519e8d7af6c9657338e20e99671daeb4000b3d93c7794f538fe",
+   "signature": "vhd8UeWVatDCaVB0yhhGRlaon4R7S2ukdvxLsngueVKDjk6jdF9P7t8j4ShydBxMIOkZNLxFWFN4uN0ZLMTrDA=="
   }
  },
  "dmg": {
-  "size": 41636342
+  "size": 41778858
  }
 }
