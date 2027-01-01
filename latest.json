@@ -1,27 +1,27 @@
 {
- "version": "0.4.6",
- "notes": "From your phone: other desktops, all windows, and a trackpad. Notifications say what they are about, and the sign of who is using your Mac is small and out of the way.",
+ "version": "0.4.7",
+ "notes": "vloop keeps itself up to date: a new version goes in when its window is closed and nothing is running.",
  "files": {
   "x86_64": {
-   "url": "https://vloop.si/desktop/files/v0.4.6/vloop-0.4.6-mac.zip",
-   "size": 42002553,
-   "sha256": "eb2412fe4af8c6c8a73b8b322a8d5f8046d18ec903203857fb669175fc69d8f0",
-   "signature": "Q7vTe8JL1DBA1WA0FXUn1Vsv2n66OHcgKSxFsqTDzZb9gRcA5dj59ja20U/nQX9nlymg3ayRHLMjmAOSWd91Ag=="
+   "url": "https://vloop.si/desktop/files/v0.4.7/vloop-0.4.7-mac.zip",
+   "size": 42048427,
+   "sha256": "0f717359a559e9afc5e41c411999610e52516b92c96b01039621d5dc3c6b3cbf",
+   "signature": "g/e+TDeiVu+p2WD0qodBmM1bZAJifcPI3og4V79/qvf+ylJUQBe7BFvJbWvEJM8k2qZhuseusg7WeuBtVWMJBA=="
   },
   "aarch64": {
-   "url": "https://vloop.si/desktop/files/v0.4.6/vloop-0.4.6-mac.zip",
-   "size": 42002553,
-   "sha256": "eb2412fe4af8c6c8a73b8b322a8d5f8046d18ec903203857fb669175fc69d8f0",
-   "signature": "CBt54m9fwoqzvvi2xxza09K6EhvOS11HsT1DpTRC2EpM0QD+jVKZmJQy8hRK5MYPySoAEaZAwq6/nuOOn5t2CQ=="
+   "url": "https://vloop.si/desktop/files/v0.4.7/vloop-0.4.7-mac.zip",
+   "size": 42048427,
+   "sha256": "0f717359a559e9afc5e41c411999610e52516b92c96b01039621d5dc3c6b3cbf",
+   "signature": "yB5ezFtKohUNxGZdfKn4xMziC3OlFVBp0bHe23c8Ch3bTw/+Ldz5FnriTJaEduWUeIAdLhlS6+Eed4SIcVw2CQ=="
   },
   "windows-x86_64": {
-   "url": "https://vloop.si/desktop/files/v0.4.6/vloop-setup.exe",
-   "size": 16439986,
-   "sha256": "febd3e0fad67a9e80abe0b70049078d7ef1e92ef2846f7c0571d8234f1062324",
-   "signature": "1TsU4pJ+jE8D6yFhtpbryoyDP/8gAA6o8gbTHNotYNSkcH8DeNetbYQE2bTrKSjaI3yzWWn7acmLfDW65IRHAw=="
+   "url": "https://vloop.si/desktop/files/v0.4.7/vloop-setup.exe",
+   "size": 16453167,
+   "sha256": "76504a3f3480d4fcd42e9c021138a16e5d11308170c0af7809cd0a62199c69bb",
+   "signature": "UzST75X8B7Hm2P5VIXA/8lZsP0CL9oQ3CAmPASfhpJ51kHQNQP5rWT7AK4ziDDUctUSABmOioNRRGUxaIIZNCQ=="
   }
  },
  "dmg": {
-  "size": 41868875
+  "size": 41889832
  }
 }
