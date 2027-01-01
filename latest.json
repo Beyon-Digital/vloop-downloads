@@ -1,27 +1,27 @@
 {
- "version": "0.4.3",
- "notes": "Talk with vloop instead of typing: press the sound waves, speak, and it answers aloud. And say yes once: This Mac, Work without asking, lets it use what you choose without a question each time.",
+ "version": "0.4.4",
+ "notes": "Talking works on the iPhone, and looks new: one orb of light that follows the voice, with large words and no card.",
  "files": {
   "x86_64": {
-   "url": "https://vloop.si/desktop/files/v0.4.3/vloop-0.4.3-mac.zip",
-   "size": 41947559,
-   "sha256": "0ab57ea52a82124bc881bd33329e19466cab1f4745fd945d039814fc871a1794",
-   "signature": "6jtEYoF2fJEVMUolZ6+2fTnE2TGzuUdQo9NYLtliR0z3HnlppQE3vhsKxxxggKFFPsA6cZ5x6igxC5Od6cuXDQ=="
+   "url": "https://vloop.si/desktop/files/v0.4.4/vloop-0.4.4-mac.zip",
+   "size": 41956439,
+   "sha256": "e01d3d7b154f3fc0784451408b0b2740290f9e97a6800d9d0c520d2e0c938b81",
+   "signature": "io8Hen9gshDnwZ1VRkpjcpk3QV3wWJDOcJsmvp8XoGXKMYXQ5D1tvY4Z6sZVsEnYBqVFbqhVMp6dj1LSj+/TCw=="
   },
   "aarch64": {
-   "url": "https://vloop.si/desktop/files/v0.4.3/vloop-0.4.3-mac.zip",
-   "size": 41947559,
-   "sha256": "0ab57ea52a82124bc881bd33329e19466cab1f4745fd945d039814fc871a1794",
-   "signature": "9vYDhmrAeh4yUmHNI1br6vbk6BMaWoN+snFpKBemqUepKqcmyl2qUHHODcVJ4UVkJ8RnLR/xhv/H9QJiszcqAw=="
+   "url": "https://vloop.si/desktop/files/v0.4.4/vloop-0.4.4-mac.zip",
+   "size": 41956439,
+   "sha256": "e01d3d7b154f3fc0784451408b0b2740290f9e97a6800d9d0c520d2e0c938b81",
+   "signature": "OxetOgQci6R3Acd6shzGefbOiAMEqt8rDMg7yIBR4vOop4ospFO2KOXLGxj96O+Ly4aRqaUCxkpW6RvTHr/VBw=="
   },
   "windows-x86_64": {
-   "url": "https://vloop.si/desktop/files/v0.4.3/vloop-setup.exe",
-   "size": 16430422,
-   "sha256": "a755f94b5ab300b6bb42d5632fc45ca55fb8c7809b240b0342bb20c8e73a109b",
-   "signature": "RPzQt2earM08YEn7vPdiFwqSead04OrUfR78bzhENS9uskBk5LDSkwUBuKQETeArxEu4Na8BKzCz1xdGOQg/BQ=="
+   "url": "https://vloop.si/desktop/files/v0.4.4/vloop-setup.exe",
+   "size": 16440182,
+   "sha256": "c0bbef1cfa83783f45b5b697d7b8590a57263b9d3b6c517004714c8a5300cbd8",
+   "signature": "Bthxpau5/qjTqNc8SZel8kw/ZggXHzkdLTfuHWNaYbRqEm2wpQJzufBgU7sEUXFb1B/EFql8S6+qJFtYjAi/DQ=="
   }
  },
  "dmg": {
-  "size": 41810826
+  "size": 41794367
  }
 }
