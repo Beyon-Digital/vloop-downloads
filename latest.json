@@ -1,27 +1,39 @@
 {
- "version": "0.4.9",
- "notes": "vloop can work in your own browser, Chrome or Safari, in tabs of its own that you can watch and stop. It is off until you switch it on under This Mac.",
+ "version": "0.4.10",
+ "notes": "Your agents can be characters that live on your Mac\u2019s desktop, and you can draw your own. vloop is there for Linux too.",
  "files": {
   "x86_64": {
-   "url": "https://vloop.si/desktop/files/v0.4.9/vloop-0.4.9-mac.zip",
-   "size": 42627397,
-   "sha256": "7b189c6c0bd75142c7e5d1527a24ba4a96054542785131e1073838b3b84822df",
-   "signature": "Wk22y8qQ47eq4SdWtVBkImCVWq3ZFCRpuJbhr306zAHFSApGYf4VX6Q/Xb1Afrq1HWLKrVNIc1uMj1lSf/0jAQ=="
+   "url": "https://vloop.si/desktop/files/v0.4.10/vloop-0.4.10-mac.zip",
+   "size": 43548636,
+   "sha256": "9915e1e5fd56a2bdb8959548a9a3581dc51dad9848830eec51ff5a39d7604e74",
+   "signature": "bP9j8I0o8bZnNv5loLKBneTLTf+7zeYPed2q9XSkwhIi9pWsBMDrZo9eL7OFXKwT/STmXljPkwVuayc/57nwAw=="
   },
   "aarch64": {
-   "url": "https://vloop.si/desktop/files/v0.4.9/vloop-0.4.9-mac.zip",
-   "size": 42627397,
-   "sha256": "7b189c6c0bd75142c7e5d1527a24ba4a96054542785131e1073838b3b84822df",
-   "signature": "XzvqVqHjC1sDM+0uOiOgs2liZllWZKr5fld0UP0OpsDR9tzH/WiKrT4GrwcJ17/HglRVN8EZstF3XLcy6q++Cg=="
+   "url": "https://vloop.si/desktop/files/v0.4.10/vloop-0.4.10-mac.zip",
+   "size": 43548636,
+   "sha256": "9915e1e5fd56a2bdb8959548a9a3581dc51dad9848830eec51ff5a39d7604e74",
+   "signature": "NKfpoK08oOxsnbmUA0uVapnRQZrZi5PsuWtoVV68cIpkDcfhkmZJ4v6AqDKZZzeTgB4YzSCbCDWbhg8FPAPxAQ=="
   },
   "windows-x86_64": {
-   "url": "https://vloop.si/desktop/files/v0.4.9/vloop-setup.exe",
-   "size": 16602620,
-   "sha256": "5a3e9f5a8e437e6a2e12c26c5138b8425787615cfa33dac2bb5956156f2da546",
-   "signature": "ZhvBBp0ZKRcm8NEnH0cijx1Qdl0IRJkYqmqDpqm8BVxOhrYIikDn7hZx/MaCg/uIMHmPB5JaDMhQ3lsVPVfJBg=="
+   "url": "https://vloop.si/desktop/files/v0.4.10/vloop-setup.exe",
+   "size": 16861865,
+   "sha256": "9e7340099b70a6e92862e353e0e275aa27dacf05f3c6e46c8de185de5c2ade44",
+   "signature": "A3e2j6DhmdxGUcJXYLkv4yIEpbChh/BlM0kEqvn8VUDPOkg7//3tZzeNrv1ISV8R1yfo0XqtqGD5cRa99U5rBw=="
+  },
+  "linux-x86_64": {
+   "url": "https://vloop.si/desktop/files/v0.4.10/vloop.AppImage",
+   "size": 91146744,
+   "sha256": "1efe7815af6ab9294d9517164ed304a35232e0ba9465cb9679811b611beb864b",
+   "signature": "MGEy2nMGxKbUnoW3Am2E97kn3fJTMXmrymLCQu0y+qE9ESy+qkwPG9N9tbZoZu6hnm5N7EqCzlsBDbT2FOE8Ag=="
   }
  },
  "dmg": {
-  "size": 42408885
+  "size": 43310695
+ },
+ "deb": {
+  "size": 13425280
+ },
+ "rpm": {
+  "size": 13430933
  }
 }
